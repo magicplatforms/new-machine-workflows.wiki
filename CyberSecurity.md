@@ -873,3 +873,122 @@ sequenceDiagram
 - **Time Indicators**: Highlights speed improvements
 - **Context Notes**: Inline explanations of each step
 - **Result Boxes**: Clear outcomes for each scenario
+
+
+<html><head></head><body><h1>Fixed AI Phishing Detection Diagrams</h1>
+<h2>1. AI-Enabled Phishing Detection Workflow</h2>
+<pre><code class="language-mermaid">sequenceDiagram
+    autonumber
+    
+    participant E as 📧 Email
+    participant ML as 🧠 ML Engine
+    participant CA as 📝 Content Analysis
+    participant BA as 👤 Behavioral Analysis
+    participant PA as 🔗 Pattern Analysis
+    participant Q as 🔒 Quarantine
+    participant U as 👤 User
+    participant W as ⚠️ Warning System
+    
+    rect rgb(200, 255, 210)
+        Note over E,W: ✅ ML-POWERED DETECTION (99%+ Accuracy)
+        
+        E-&gt;&gt;ML: Incoming email
+        
+        par Multi-Layer Analysis
+            ML-&gt;&gt;CA: Analyze content&lt;br/&gt;&amp; linguistics
+            CA--&gt;&gt;ML: Threat indicators
+        and
+            ML-&gt;&gt;BA: Check sender&lt;br/&gt;behavior patterns
+            BA--&gt;&gt;ML: Anomaly score
+        and
+            ML-&gt;&gt;PA: Compare communication&lt;br/&gt;patterns
+            PA--&gt;&gt;ML: Risk assessment
+        end
+        
+        ML-&gt;&gt;ML: Calculate threat&lt;br/&gt;probability
+        
+        alt High Risk (&gt;90%)
+            ML-&gt;&gt;Q: Auto-quarantine
+            Q-&gt;&gt;U: Notification with&lt;br/&gt;safe preview
+            Note over U: 🛡️ Protected
+        else Medium Risk
+            ML-&gt;&gt;W: Real-time warning
+            W-&gt;&gt;U: Visual alert in email
+            Note over U: ⚠️ Informed decision
+        else Low Risk
+            ML-&gt;&gt;U: Deliver normally
+        end
+        
+        Note over ML,U: 📊 90% reduction in successful attacks
+    end
+</code></pre>
+<h2>2. Traditional Phishing Detection (Before AI)</h2>
+<pre><code class="language-mermaid">sequenceDiagram
+    participant U as 👤 User
+    participant E as 📧 Email Server
+    participant G as 🚪 Email Gateway
+    participant F as 📝 Keyword Filter
+    participant B as 🚫 Blacklist
+    participant I as 💼 IT Team
+    participant A as ⚠️ Attack Success
+    
+    rect rgb(255, 200, 200)
+        Note over U,A: Traditional Phishing Detection (Limited Effectiveness)
+    end
+    
+    E-&gt;&gt;G: Incoming Email
+    G-&gt;&gt;F: Check Keywords
+    F-&gt;&gt;G: Basic Match (40% caught)
+    
+    rect rgb(255, 230, 230)
+        Note right of F: Only catches obvious&lt;br/&gt;phishing keywords
+    end
+    
+    G-&gt;&gt;B: Check Blacklist
+    B-&gt;&gt;G: Known Bad Domains (30% caught)
+    
+    rect rgb(255, 230, 230)
+        Note right of B: Misses new domains&lt;br/&gt;and sophisticated attacks
+    end
+    
+    G-&gt;&gt;U: Sophisticated Phishing Delivered ❌
+    
+    rect rgb(255, 100, 100)
+        Note over U,I: Critical Gap: 30% of phishing reaches users
+    end
+    
+    alt User Clicks Link
+        U-&gt;&gt;A: 🎯 Attack Successful
+        A-&gt;&gt;I: Breach Notification
+        I-&gt;&gt;U: Too Late Response 😓
+    else User Reports
+        U-&gt;&gt;I: Inconsistent Reporting
+        I-&gt;&gt;G: Manual Block (Delayed)
+    end
+    
+    rect rgb(255, 200, 200)
+        Note over U,A: Result: High click rates, delayed response
+    end
+</code></pre>
+<h2>Performance Comparison Table</h2>
+
+Workflow | Traditional Time | AI-Enabled Time | Improvement
+-- | -- | -- | --
+Threat Intelligence | Hours/Days | Minutes | 80% faster protection
+Anomaly Detection | Months (dwell time) | Hours | 95% attack catch rate
+Vulnerability Prioritization | Inefficient | Optimized | 60% faster critical patches
+Incident Response | Hours/Days | Seconds | 80% automated responses
+
+
+<h2>Visual Impact Legend</h2>
+<ul>
+<li>🔴 <strong>Red Boxes</strong>: Manual, slow, reactive processes</li>
+<li>🟢 <strong>Green Boxes</strong>: AI-enabled, fast, proactive processes</li>
+<li>⚠️ <strong>Warning Icons</strong>: Problem areas in traditional workflows</li>
+<li>✅ <strong>Check Icons</strong>: Solutions provided by AI</li>
+<li>⏰ <strong>Time Icons</strong>: Significant delays</li>
+<li>🚀 <strong>Rocket Icons</strong>: Speed improvements</li>
+<li>📈 <strong>Chart Icons</strong>: Measurable improvements</li>
+</ul>
+<hr>
+<p><em>This visual guide demonstrates the transformative impact of AI on cyber security operations, showing clear improvements in speed, accuracy, and effectiveness across all critical workflows.</em></p></body></html>
